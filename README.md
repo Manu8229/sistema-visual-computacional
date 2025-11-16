@@ -83,4 +83,4 @@ python sistema_inspecao_otimizado.py
 
 ## Créditos
 
-Desenvolvido por [Seu Nome].
+Desenvolvido por [Manoel Miranda].
